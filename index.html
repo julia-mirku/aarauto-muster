@@ -805,11 +805,142 @@ html body #bewertungen .haken{row-gap:22px}
   .erst-alt .erst-schalter{top:168px}
   .erst-schalter a{padding:7px 11px}
 }
+
+/* ===== Varianten erster Block (nur Entwurf) ===== */
+.va{display:none}
+.va-1 .va1,.va-2 .va2,.va-3 .va3{display:flex}
+.erst-neu .start>picture,.erst-neu .start>.start-wrap{display:none}
+.start::after{display:none}
+.va{position:absolute;inset:0}
+.va-logo{font-family:var(--kopf);font-weight:800;font-size:40px;letter-spacing:-.01em;color:#fff;line-height:1;display:flex;flex-direction:column;gap:6px;margin-bottom:min(22px,2.6vh)}
+.va-logo span{font-family:var(--body);font-weight:600;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#cfd2d6}
+.va h1{font-family:var(--kopf);font-weight:800;line-height:.98;text-transform:uppercase;color:#fff}
+.va h1 em{font-style:normal;color:#C2414E}
+.va-lead{margin-top:16px;font-size:clamp(17px,1.3vw,20px);line-height:1.5;color:#e6e7e9;max-width:34em}
+.va-knoepfe{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.va-fakten{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:16px;font-weight:600;color:#e6e7e9}
+.va-fakten a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.va-fakten b{font-family:var(--kopf);font-size:22px;color:#fff}
+.va .sterne{color:#F5B301;letter-spacing:.06em}
+@media (hover:hover){.ready .va-fakten a:hover{text-decoration:underline;text-underline-offset:3px}}
+/* --- 1: Bestand zuerst --- */
+.va1{background:radial-gradient(120% 90% at 85% 10%,#1d1416 0%,#0C0C0D 55%);align-items:center}
+.va1::before{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:#9B1B2A}
+.va1-wrap{position:relative;width:min(1360px,100% - 64px);margin-inline:auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,3.4vw,56px);align-items:center}
+.va1 h1{font-size:clamp(40px,min(4.3vw,8.2vh),70px)}
+.va1-suche{margin-top:22px}
+.va1-suche>span{display:block;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#9a9ea5;margin-bottom:10px}
+.va-chips{display:flex;flex-wrap:wrap;gap:8px}
+.va-chip{font:600 15px/1 var(--body);color:#fff;background:#1c1d20;border:1px solid #34363b;border-radius:999px;padding:10px 15px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+@media (hover:hover){.va-chip:hover{background:#9B1B2A;border-color:#9B1B2A;transform:translateY(-1px)}}
+.va-chip:focus:not(:focus-visible){outline:none}
+.va1-kopf{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;color:#cfd2d6}
+.va1-kopf span{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#9a9ea5}
+.va1-kopf b{font-family:var(--kopf);font-size:44px;line-height:.8;color:#C2414E}
+.va1-kopf small{font-size:14px;font-weight:600}
+.va1-autos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.va-auto{display:block;background:#17181b;border:1px solid #2a2c30;border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;transition:transform .25s,border-color .25s,box-shadow .25s}
+@media (hover:hover){.va-auto:hover{transform:translateY(-4px);border-color:#9B1B2A;box-shadow:0 14px 30px rgba(0,0,0,.45)}.va-auto:hover img{transform:scale(1.04)}}
+.va-foto{aspect-ratio:4/3;overflow:hidden}
+.va-foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.va-txt{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px}
+.va-txt small{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a9ea5}
+.va-txt b{font-family:var(--kopf);font-size:21px;line-height:1.05;text-transform:uppercase}
+.va-txt span{font-size:14px;color:#b9bcc2}
+.va-txt strong{font-family:var(--kopf);font-size:24px;color:#C2414E;margin-top:6px}
+@media (max-height:700px) and (min-width:701px){.va1 .va-lead{display:none}.va1-suche{margin-top:16px}.va-txt{padding:10px 12px 12px}}
+/* --- 2: Showroom (Kino) --- */
+.va2{flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.va2 picture{position:absolute;inset:0}
+.va2-bild{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.va2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,9,.86) 0%,rgba(8,8,9,.76) 46%,rgba(8,8,9,.22) 72%,rgba(8,8,9,.7) 100%);pointer-events:none}
+.va2-inhalt{position:relative;z-index:2;text-shadow:0 2px 14px rgba(0,0,0,.65);display:flex;flex-direction:column;align-items:center;margin-top:-14vh;padding:0 24px}
+.va2 .va-logo{align-items:center}
+.va2 h1{font-size:clamp(44px,min(5.6vw,9.6vh),92px);max-width:13em}
+.va2 .va-lead{margin-inline:auto;text-wrap:balance}
+.va2 .va-knoepfe{justify-content:center}
+.va2-leiste{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;justify-content:center;padding:14px 20px;background:rgba(12,12,13,.66);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-top:1px solid rgba(255,255,255,.08)}
+.va2-fakten{margin-top:0;justify-content:center}
+/* --- 3: Übergabe (geteilt) --- */
+.va3{background:#0C0C0D}
+.va3-text{position:relative;z-index:2;flex:0 0 46%;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(28px,4vw,64px) 0 max(32px,calc((100vw - 1360px)/2))}
+.va3 h1{font-size:clamp(40px,min(4.4vw,8.4vh),74px)}
+.va3-foto{position:relative;flex:1;overflow:hidden}
+.va3-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.va3-foto::before{content:"";position:absolute;inset:0 auto 0 0;width:90px;z-index:1;background:linear-gradient(90deg,#0C0C0D,rgba(12,12,13,0))}
+.va3-foto span{position:absolute;left:24px;bottom:22px;z-index:2;font:700 13px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:#fff;background:#9B1B2A;padding:10px 14px;border-radius:999px}
+.va3-stimme{display:flex;gap:18px;align-items:center;margin-top:24px;padding:16px 18px;border:1px solid #2a2c30;border-radius:14px;background:#151619;color:#e6e7e9;text-decoration:none;max-width:34em;transition:border-color .25s,transform .25s}
+@media (hover:hover){.va3-stimme:hover{border-color:#9B1B2A;transform:translateY(-2px)}}
+.va3-note{display:flex;flex-direction:column;align-items:center;flex:0 0 auto}
+.va3-note b{font-family:var(--kopf);font-size:44px;line-height:.9;color:#fff}
+.va3-note small{font-size:11px;font-weight:700;color:#9a9ea5;margin-top:4px;text-align:center;max-width:9em}
+.va3-stimme blockquote{font-size:16px;line-height:1.45;font-style:italic}
+.va3-stimme cite{display:block;margin-top:6px;font-style:normal;font-size:13px;font-weight:700;color:#9a9ea5}
+.va3-fakten{margin-top:14px}
+@media (max-height:700px) and (min-width:701px){.va3 .va-lead{display:none}.va3-stimme{margin-top:18px;padding:12px 14px}}
+/* --- Umschalter --- */
+.va-schalter{position:fixed;right:16px;top:calc(var(--mkh,33px) + 14px);z-index:120;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:rgba(12,12,13,.92);border:1px solid #3a3c41;font:600 13px/1 var(--body);color:#cfd2d6;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.va-schalter span{padding:0 8px 0 10px}
+.va-schalter button{font:700 14px/1 var(--body);color:#fff;background:none;border:0;border-radius:999px;padding:9px 14px;cursor:pointer}
+.va-schalter button[aria-pressed="true"]{background:#9B1B2A}
+.va-schalter button:focus:not(:focus-visible){outline:none}
+@media (hover:hover){.va-schalter button:hover{box-shadow:inset 0 0 0 1.5px #C2414E}}
+/* --- Tablet --- */
+@media (min-width:701px) and (max-width:1100px){
+  .va1-wrap{grid-template-columns:1fr;gap:22px}
+  .va1-autos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .va3{flex-direction:column-reverse}
+  .va3-foto{flex:0 0 40%}
+  .va3-foto::before{inset:auto 0 0 0;width:auto;height:80px;background:linear-gradient(0deg,#0C0C0D,rgba(12,12,13,0))}
+  .va3-foto img{object-position:50% 40%}
+  .va3-foto span{left:auto;right:24px;bottom:auto;top:76px}
+  .va3-text{flex:1;padding:0 40px;justify-content:center}
+}
+/* --- Telefon --- */
+@media (max-width:700px){
+  .va{position:relative;inset:auto;flex-direction:column;width:100%}
+  .va-logo{font-size:30px;margin-bottom:12px}
+  .va-lead{font-size:16px;margin-top:10px}
+  .va-knoepfe .btn{flex:1 1 auto;justify-content:center}
+  .va-fakten{font-size:15px}
+  .va1{padding:26px 0 34px}
+  .va1-wrap{grid-template-columns:1fr;width:calc(100% - 36px);gap:22px}
+  .va1 h1{font-size:36px}
+  .va1-autos{grid-template-columns:1fr;gap:10px}
+  .va-auto{display:grid;grid-template-columns:118px 1fr}
+  .va-foto{aspect-ratio:auto;height:100%}
+  .va-txt{padding:10px 12px}
+  .va-txt b{font-size:18px}.va-txt strong{font-size:20px;margin-top:2px}
+  .va1-kopf b{font-size:34px}
+  .va1-links .va-lead{display:none}
+  .va1-wrap{display:flex;flex-direction:column;gap:0;align-items:stretch}
+  .va-chips{display:grid;grid-template-columns:1fr 1fr}.va-chip{text-align:center}.va1-links{display:contents}
+  .va1 .va-logo{order:1;align-items:flex-start;text-align:left}.va1 h1{order:2}.va1-rechts{order:3;margin-top:20px}.va1-suche{order:4}.va1 .va-knoepfe{order:5}.va1 .va-fakten{order:6}
+  .va1-kopf{margin-bottom:10px}
+  .va2{min-height:calc(100svh - var(--mkh,43px));justify-content:flex-start}
+  .va2 picture{position:absolute;inset:0;height:auto;min-height:0}
+  .va2-bild{position:absolute;inset:0;object-position:50% 70%}
+  .va2::after{background:linear-gradient(180deg,rgba(8,8,9,.88) 0%,rgba(8,8,9,.72) 46%,rgba(8,8,9,.1) 72%,rgba(8,8,9,.75) 100%)}
+  .va2-inhalt{margin-top:34px}
+  .va2 h1{font-size:38px}
+  .va2-leiste{padding:12px 14px}
+  .va3{flex-direction:column-reverse}
+  .va3-foto{flex:none;height:36svh;min-height:230px}
+  .va3-foto::before{inset:auto 0 0 0;width:auto;height:70px;background:linear-gradient(0deg,#0C0C0D,rgba(12,12,13,0))}
+  .va3-foto span{left:14px;bottom:auto;top:14px;font-size:11px;padding:8px 11px}
+  .va3-text{flex:none;padding:0 18px 34px;margin-top:-10px}
+  .va3 h1{font-size:36px}
+  .va3-stimme{gap:14px;padding:12px 14px}
+  .va3-note b{font-size:34px}
+  .va-schalter{right:10px;top:calc(var(--mkh,43px) + 10px);font-size:12px}
+  .va-schalter span{display:none}
+  .va-schalter button{padding:8px 12px}
+}
 </style>
 </head>
 <body>
 <div class="mk-hinweis" id="mk-hinweis" role="note" lang="de" data-jr onclick="if(!event.target.closest('a'))window.open('https://webstudio-mirku.ch/','_blank','noopener')"><i aria-hidden="true"></i>Website-Entwurf von <a class="jr-link" href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a> · nur zur Ansicht – einige Links und Funktionen sind noch nicht aktiv.</div>
-<script>document.documentElement.classList.replace('no-js','js');document.documentElement.classList.add('erst-neu');</script>
+<script>document.documentElement.classList.replace('no-js','js');document.documentElement.classList.add('erst-neu');(function(){var v='1';try{v=new URLSearchParams(location.search).get('v')||localStorage.getItem('aa-va')||'1'}catch(e){}if(!/^[123]$/.test(v))v='1';document.documentElement.classList.add('va-'+v)})();</script>
 
 <header class="kopf">
   <div class="wrap">
@@ -830,22 +961,9 @@ html body #bewertungen .haken{row-gap:22px}
 <!-- ============ HERO ============ -->
 <!-- ============ START (neu) ============ -->
 <section class="start" id="start" aria-label="Aarauto – Karadeniz">
-  <picture><source media="(max-width:700px)" srcset="img/car_1.jpg"><img class="start-bild" src="img/start_2.jpg" alt="Schwarzer Mercedes-AMG GLB vor den roten Toren von Aarauto" width="3600" height="1200" fetchpriority="high"></picture>
-  <div class="start-wrap">
-    <div class="start-karte">
-      <div class="start-logo">aarauto<span>Karadeniz · Aarau</span></div>
-      <h1>Occasionen mit <em>ehrlicher Beratung.</em></h1>
-      <p class="start-lead">Talha Karadeniz verkauft gepflegte Occasionen und betreut Ihr Auto in der eigenen Werkstatt – an der Neumattstrasse 36 in Aarau.</p>
-      <div class="start-knoepfe">
-        <a class="btn btn-o" href="tel:+41798992269"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>079 899 22 69</a>
-        <a class="btn btn-r" href="#occasionen">12 Occasionen ansehen</a>
-      </div>
-      <div class="start-fakten">
-        <a href="#bewertungen"><b>5,0</b> <span class="sterne">★★★★★</span> 271 Google-Bewertungen</a>
-        <a href="#zeiten"><span class="status" id="status-start"><i></i><span>Öffnungszeiten</span></span></a>
-      </div>
-    </div>
-  </div>
+<div class="va va1"><div class="va1-wrap"><div class="va1-links"><div class="va-logo">aarauto<span>Karadeniz · Aarau</span></div><h1>Occasionen mit <em>ehrlicher Beratung.</em></h1><p class="va-lead">Talha Karadeniz verkauft gepflegte Occasionen und betreut Ihr Auto in der eigenen Werkstatt.</p><div class="va1-suche"><span>Schnell finden</span><div class="va-chips"><button type="button" class="va-chip" data-set="getriebe:Automat">Automat</button><button type="button" class="va-chip" data-set="karo:Kombi|SUV|Van / Bus">Familie</button><button type="button" class="va-chip" data-set="ps:300">Ab 300 PS</button><button type="button" class="va-chip" data-set="jahr:2018">Ab Jahrgang 2018</button></div></div><div class="va-knoepfe"><a class="btn btn-o" href="tel:+41798992269"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>079 899 22 69</a><a class="btn btn-r" href="#occasionen">12 Occasionen ansehen</a></div><div class="va-fakten"><a href="#bewertungen"><b>5,0</b> <span class="sterne">★★★★★</span> 271 Google-Bewertungen</a><a href="#zeiten"><span class="status" id="status-v1"><i></i><span>Öffnungszeiten</span></span></a></div></div><div class="va1-rechts"><div class="va1-kopf"><span>Gerade auf dem Platz</span><b>12</b><small>Occasionen · Beispielangebote</small></div><div class="va1-autos"><a class="va-auto" href="#occasionen"><div class="va-foto"><img src="img/car_1.jpg" alt="Mercedes-AMG GLB 35 4MATIC" width="900" height="675" loading="eager"></div><div class="va-txt"><small>Mercedes-AMG</small><b>GLB 35 4MATIC</b><span>08.2021 · 44’000 km</span><strong>CHF 46’900.–</strong></div></a><a class="va-auto" href="#occasionen"><div class="va-foto"><img src="img/car_9.jpg" alt="Audi S3 Sportback quattro" width="900" height="675" loading="eager"></div><div class="va-txt"><small>Audi</small><b>S3 Sportback quattro</b><span>05.2021 · 39’000 km</span><strong>CHF 41’900.–</strong></div></a><a class="va-auto" href="#occasionen"><div class="va-foto"><img src="img/car_12.jpg" alt="VW Golf 8 GTI Clubsport" width="900" height="675" loading="eager"></div><div class="va-txt"><small>VW</small><b>Golf 8 GTI Clubsport</b><span>06.2022 · 28’000 km</span><strong>CHF 39’900.–</strong></div></a></div></div></div></div>
+<div class="va va2"><picture><source media="(max-width:700px)" srcset="img/v2_halle_m.jpg"><img class="va2-bild" src="img/v2_halle.jpg" alt="Showroom von Aarauto mit Occasionen auf dem Parkett" width="1440" height="1080"></picture><div class="va2-inhalt"><div class="va-logo">aarauto<span>Karadeniz · Aarau</span></div><h1>Occasionen mit <em>ehrlicher Beratung.</em></h1><p class="va-lead">Gepflegte Occasionen, eigene Werkstatt – an der Neumattstrasse 36 in Aarau.</p><div class="va-knoepfe"><a class="btn btn-o" href="tel:+41798992269"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>079 899 22 69</a><a class="btn btn-r" href="#occasionen">12 Occasionen ansehen</a></div></div><div class="va2-leiste"><div class="va-fakten va2-fakten"><a href="#bewertungen"><b>5,0</b> <span class="sterne">★★★★★</span> 271 Google-Bewertungen</a><a href="#zeiten"><span class="status" id="status-v2"><i></i><span>Öffnungszeiten</span></span></a></div></div></div>
+<div class="va va3"><div class="va3-text"><div class="va-logo">aarauto<span>Karadeniz · Aarau</span></div><h1>Occasionen mit <em>ehrlicher Beratung.</em></h1><p class="va-lead">Talha Karadeniz verkauft gepflegte Occasionen und betreut Ihr Auto in der eigenen Werkstatt – an der Neumattstrasse 36 in Aarau.</p><div class="va-knoepfe"><a class="btn btn-o" href="tel:+41798992269"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>079 899 22 69</a><a class="btn btn-r" href="#occasionen">12 Occasionen ansehen</a></div><a class="va3-stimme" href="#bewertungen"><div class="va3-note"><b>5,0</b><span class="sterne">★★★★★</span><small>271 Google-Bewertungen</small></div><blockquote>«Talha, der Besitzer ist ein ehrlicher und äusserst freundlicher Autohändler.»<cite>Anja B., Google-Bewertung</cite></blockquote></a><div class="va-fakten va3-fakten"><a href="#zeiten"><span class="status" id="status-v3"><i></i><span>Öffnungszeiten</span></span></a></div></div><div class="va3-foto"><img src="img/halle_7.jpg" alt="Übergabe bei Aarauto: Auto mit roter Schleife im Showroom" width="1200" height="900"><span>Übergabe mit Schleife</span></div></div>
 </section>
 <div class="tor-lauf">
 <section class="hero" aria-label="Aarauto">
@@ -1540,7 +1658,7 @@ function status(){
   for(var d=1;d<=7;d++){ var n=TAGE[(J.tag+d)%7]; if(n.z.length) return {offen:false,txt:'Geschlossen · öffnet '+(d===1?'morgen':n.n)+' '+hm(n.z[0][0])}; }
 }
 var st=status();
-['status-hero','status-tafel','status-start'].forEach(function(id){ var el=D.getElementById(id); if(!el) return; el.classList.toggle('offen',st.offen); el.lastElementChild.textContent=st.txt; });
+['status-hero','status-tafel','status-start','status-v1','status-v2','status-v3'].forEach(function(id){ var el=D.getElementById(id); if(!el) return; el.classList.toggle('offen',st.offen); el.lastElementChild.textContent=st.txt; });
 var tageEl=D.getElementById('tage'), tn=D.getElementById('tn'), zz=D.getElementById('zz');
 tageEl.innerHTML=TAGE.map(function(t,i){return '<button type="button" role="tab" class="tag-k'+(t.z.length?'':' zu')+(i===J.tag?' heute':'')+'" data-i="'+i+'" aria-selected="'+(i===J.tag)+'" aria-label="'+t.n+'">'+t.k+'<small>'+(i===J.tag?'heute':(t.z.length?(t.z.length>1?'ganzer Tag':'bis '+hm(t.z[t.z.length-1][1]).replace(':00','')):'zu'))+'</small></button>'}).join('');
 function waehle(i){ tageEl.querySelectorAll('.tag-k').forEach(function(b){b.setAttribute('aria-selected', +b.dataset.i===i?'true':'false')}); tn.textContent=TAGE[i].n+(i===J.tag?' · heute':''); zz.textContent=zeitText(TAGE[i]); zz.classList.toggle('zu',!TAGE[i].z.length); }
@@ -1586,9 +1704,22 @@ setInterval(zeigen,30000);
 (function(){ if(ERST!=='neu') return; var k=D.querySelector('.kopf'), st=D.getElementById('start');
   function pr(){ var ende=st.getBoundingClientRect().bottom; k.classList.toggle('da', ende<=k.offsetHeight+4); }
   pr(); window.addEventListener('scroll',pr,{passive:true}); window.addEventListener('resize',pr); })();
+/* Varianten erster Block: Umschalter + Schnellwahl */
+(function(){ var H=D.documentElement;
+  function setz(v){ H.classList.remove('va-1','va-2','va-3'); H.classList.add('va-'+v);
+    D.querySelectorAll('.va-schalter button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.v===v); });
+    try{ localStorage.setItem('aa-va',v); var u=new URL(location.href); u.searchParams.set('v',v); history.replaceState(null,'',u); }catch(e){} }
+  var akt=(H.className.match(/va-([123])/)||[0,'1'])[1]; setz(akt);
+  D.addEventListener('click',function(ev){ var b=ev.target.closest&&ev.target.closest('.va-schalter button'); if(b){ setz(b.dataset.v); b.blur(); } });
+  if(D.readyState==='loading') D.addEventListener('DOMContentLoaded',function(){ setz(akt); });
+  D.querySelectorAll('.va-chip').forEach(function(c){ c.addEventListener('click',function(){
+    var o=D.querySelector('#e-schnell [data-set="'+c.dataset.set+'"]'); if(o) o.click();
+    var z=D.getElementById('occasionen'); if(z) z.scrollIntoView({behavior:'smooth'}); }); });
+})();
 })();
 </script>
 <script>/* Plaschke: beim ersten Scrollversuch fährt sie weg (die Seite steht hier, bis das Tor offen ist) */
 /* Hinweis-Leiste klappt nicht mehr zu: das Zuklappen hat das Autobild beim Öffnen der Jalousie verschoben (PД3) */</script>
+<div class="va-schalter" role="group" aria-label="Variante erster Block"><span>Erster Block</span><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button></div>
 </body>
 </html>
