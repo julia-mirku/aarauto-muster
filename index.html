@@ -994,7 +994,7 @@ html body #bewertungen .haken{row-gap:22px}
 </head>
 <body>
 <div class="mk-hinweis" id="mk-hinweis" role="note" lang="de" data-jr onclick="if(!event.target.closest('a'))window.open('https://webstudio-mirku.ch/','_blank','noopener')"><i aria-hidden="true"></i>Website-Entwurf von <a class="jr-link" href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a> · nur zur Ansicht – einige Links und Funktionen sind noch nicht aktiv.</div>
-<script>document.documentElement.classList.replace('no-js','js');document.documentElement.classList.add('erst-neu');(function(){var n=false;try{var q=new URLSearchParams(location.search).get('ver');if(q){n=q==='new';localStorage.setItem('aa-ver',q)}else n=localStorage.getItem('aa-ver')==='new'}catch(e){}window.NU=n;if(n)document.documentElement.classList.add('nu')})();document.documentElement.classList.add('va-3');</script>
+<script>document.documentElement.classList.replace('no-js','js');document.documentElement.classList.add('erst-neu');window.NU=true;document.documentElement.classList.add('nu');document.documentElement.classList.add('va-3');</script>
 
 <header class="kopf">
   <div class="wrap">
@@ -1783,20 +1783,9 @@ setInterval(zeigen,30000);
 (function(){ if(ERST!=='neu') return; var k=D.querySelector('.kopf'), st=D.getElementById('start');
   function pr(){ var ende=st.getBoundingClientRect().bottom; k.classList.toggle('da', ende<=k.offsetHeight+4); }
   pr(); window.addEventListener('scroll',pr,{passive:true}); window.addEventListener('resize',pr); })();
-/* OLD / NEW umschalten: neu laden, Scrollposition behalten */
-(function(){ var H=D.documentElement;
-  function mark(){ D.querySelectorAll('.ver-schalter button').forEach(function(b){ b.setAttribute('aria-pressed', (b.dataset.ver==='new')===!!window.NU); }); }
-  mark(); if(D.readyState==='loading') D.addEventListener('DOMContentLoaded',mark);
-  try{ var y=sessionStorage.getItem('aa-ver-y'); if(y!==null){ sessionStorage.removeItem('aa-ver-y'); var yy=+y; window.addEventListener('load',function(){ setTimeout(function(){ scrollTo(0,yy); },60); }); } }catch(e){}
-  D.addEventListener('click',function(ev){ var b=ev.target.closest&&ev.target.closest('.ver-schalter button'); if(!b) return;
-    if((b.dataset.ver==='new')===!!window.NU) return;
-    try{ sessionStorage.setItem('aa-ver-y',scrollY); localStorage.setItem('aa-ver',b.dataset.ver); }catch(e){}
-    var u=new URL(location.href); u.searchParams.set('ver',b.dataset.ver); location.href=u.toString(); });
-})();
 })();
 </script>
 <script>/* Plaschke: beim ersten Scrollversuch fährt sie weg (die Seite steht hier, bis das Tor offen ist) */
 /* Hinweis-Leiste klappt nicht mehr zu: das Zuklappen hat das Autobild beim Öffnen der Jalousie verschoben (PД3) */</script>
-<div class="ver-schalter" role="group" aria-label="Version der Seite"><span>Seite</span><button type="button" data-ver="old">OLD</button><button type="button" data-ver="new">NEW</button></div>
 </body>
 </html>
